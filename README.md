@@ -1,6 +1,6 @@
 # resume-mcp
 
-An MCP server that answers questions about `<your-name>`'s experience from a single `resume.json` file. Connect it to Claude, Cursor or any other MCP client, then ask about roles, skills and projects.
+An MCP server that answers questions about my experience from a single `resume.json` file. Connect it to Claude, Cursor or any other MCP client, then ask about roles, skills and projects.
 
 ## Connect
 
@@ -39,7 +39,7 @@ All tools are read-only.
 
 Things to try:
 
-- "What has `<your-name>` built with React Native?"
+- "What has Xavier built with React Native?"
 - "Which roles involved Postgres, and when?"
 - Run the `assess-fit` prompt with a job description.
 
