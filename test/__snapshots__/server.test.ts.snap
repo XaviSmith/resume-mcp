@@ -1,0 +1,1119 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`with a auto client > get_contact {} matches its snapshot 1`] = `
+{
+  "availability": "Open to senior full-stack or mobile roles, remote in US time zones or hybrid in Portland. Two weeks' notice.",
+  "email": "jordan@example.com",
+  "name": "Jordan Example",
+  "preferredContact": "Email",
+  "profiles": [
+    {
+      "network": "GitHub",
+      "url": "https://github.com/example",
+    },
+    {
+      "network": "LinkedIn",
+      "url": "https://www.linkedin.com/in/example",
+    },
+  ],
+  "website": "https://example.com",
+}
+`;
+
+exports[`with a auto client > get_profile {} matches its snapshot 1`] = `
+{
+  "education": [
+    {
+      "area": "Computer Science",
+      "courses": [],
+      "endDate": "2016-05",
+      "institution": "Example State University",
+      "startDate": "2012-09",
+      "studyType": "Bachelor of Science",
+    },
+  ],
+  "headline": "Senior Full-Stack Engineer: React, React Native, Node.js",
+  "links": [
+    {
+      "network": "GitHub",
+      "url": "https://github.com/example",
+      "username": "example",
+    },
+    {
+      "network": "LinkedIn",
+      "url": "https://www.linkedin.com/in/example",
+      "username": "example",
+    },
+  ],
+  "location": "Portland, Oregon, US",
+  "name": "Jordan Example",
+  "summary": "PLACEHOLDER DATA: replace with your own résumé before launch. Full-stack engineer with nine years of TypeScript across web and mobile. Shipped a React Native app to 200,000 monthly patients, built booking and payments systems on PostgreSQL, and set up AI-assisted review workflows for a team of 12.",
+  "website": "https://example.com",
+}
+`;
+
+exports[`with a auto client > get_project {"name":"recital"} matches its snapshot 1`] = `
+{
+  "projects": [
+    {
+      "description": "Open-source scheduling helper that music schools use to plan student recitals.",
+      "endDate": "2024-08",
+      "highlights": [
+        "Next.js app with Drizzle ORM and PostgreSQL.",
+        "Used by 40 music schools.",
+      ],
+      "keywords": [
+        "open source",
+        "scheduling",
+      ],
+      "name": "Recital Planner",
+      "roles": [
+        "Maintainer",
+      ],
+      "skills": [
+        "Next.js",
+        "PostgreSQL",
+        "TypeScript",
+      ],
+      "startDate": "2023-05",
+      "url": "https://github.com/example/recital-planner",
+    },
+  ],
+}
+`;
+
+exports[`with a auto client > get_role {"company":"northwind"} matches its snapshot 1`] = `
+{
+  "roles": [
+    {
+      "company": "Northwind Health",
+      "endDate": "present",
+      "highlights": [
+        "Shipped the patient app to the App Store and Google Play with React Native and Expo; it reached 200,000 monthly active patients.",
+        "Cut cold-start time by 45% by moving to React Native's New Architecture and lazy-loading screens.",
+        "Built a shared TypeScript API client used by the mobile app and the Next.js clinician portal.",
+        "Set up Claude Code review agents and CI guardrails for a team of 12; median time to first review fell from two days to six hours.",
+      ],
+      "keywords": [
+        "telehealth",
+        "HIPAA",
+        "mobile",
+      ],
+      "location": "Remote",
+      "position": "Senior Software Engineer, Mobile and Web",
+      "skills": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "AI-assisted development",
+      ],
+      "startDate": "2022-03",
+      "summary": "Patient app and clinician web tools for a telehealth provider.",
+      "url": "https://example.com/northwind",
+    },
+  ],
+}
+`;
+
+exports[`with a auto client > list_skills {"category":"Mobile"} matches its snapshot 1`] = `
+{
+  "categories": [
+    {
+      "category": "Mobile",
+      "skills": [
+        {
+          "keywords": [
+            "RN",
+            "New Architecture",
+          ],
+          "level": "Advanced",
+          "name": "React Native",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "EAS",
+          ],
+          "level": "Advanced",
+          "name": "Expo",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}
+`;
+
+exports[`with a auto client > list_skills {} matches its snapshot 1`] = `
+{
+  "categories": [
+    {
+      "category": "Languages",
+      "skills": [
+        {
+          "keywords": [
+            "TS",
+          ],
+          "level": "Expert",
+          "name": "TypeScript",
+          "projects": [
+            "resume-mcp",
+            "Recital Planner",
+          ],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "JS",
+          ],
+          "level": "Expert",
+          "name": "JavaScript",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Contoso Logistics",
+              "endDate": "2018-12",
+              "position": "Software Engineer",
+              "startDate": "2016-06",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      "category": "Web",
+      "skills": [
+        {
+          "keywords": [],
+          "level": "Expert",
+          "name": "React",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+            {
+              "company": "Contoso Logistics",
+              "endDate": "2018-12",
+              "position": "Software Engineer",
+              "startDate": "2016-06",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "App Router",
+            "Server Components",
+          ],
+          "level": "Advanced",
+          "name": "Next.js",
+          "projects": [
+            "Recital Planner",
+          ],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      "category": "Mobile",
+      "skills": [
+        {
+          "keywords": [
+            "RN",
+            "New Architecture",
+          ],
+          "level": "Advanced",
+          "name": "React Native",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "EAS",
+          ],
+          "level": "Advanced",
+          "name": "Expo",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      "category": "Backend",
+      "skills": [
+        {
+          "keywords": [
+            "Express",
+          ],
+          "level": "Expert",
+          "name": "Node.js",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+            {
+              "company": "Contoso Logistics",
+              "endDate": "2018-12",
+              "position": "Software Engineer",
+              "startDate": "2016-06",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "Postgres",
+            "SQL",
+          ],
+          "level": "Advanced",
+          "name": "PostgreSQL",
+          "projects": [
+            "Recital Planner",
+          ],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "payments",
+            "webhooks",
+          ],
+          "level": "Intermediate",
+          "name": "Stripe",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "MCP",
+          ],
+          "level": "Intermediate",
+          "name": "Model Context Protocol",
+          "projects": [
+            "resume-mcp",
+          ],
+          "usedIn": [],
+        },
+        {
+          "keywords": [
+            "Workers",
+          ],
+          "level": "Intermediate",
+          "name": "Cloudflare Workers",
+          "projects": [
+            "resume-mcp",
+          ],
+          "usedIn": [],
+        },
+      ],
+    },
+    {
+      "category": "Testing and delivery",
+      "skills": [
+        {
+          "keywords": [
+            "end-to-end tests",
+            "e2e",
+          ],
+          "level": "Advanced",
+          "name": "Playwright",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "containers",
+          ],
+          "level": "Intermediate",
+          "name": "Docker",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Contoso Logistics",
+              "endDate": "2018-12",
+              "position": "Software Engineer",
+              "startDate": "2016-06",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "Claude Code",
+            "code review agents",
+          ],
+          "level": "Advanced",
+          "name": "AI-assisted development",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}
+`;
+
+exports[`with a auto client > search_experience {"query":"Computer Science"} matches its snapshot 1`] = `
+{
+  "education": [
+    {
+      "area": "Computer Science",
+      "courses": [],
+      "endDate": "2016-05",
+      "institution": "Example State University",
+      "matchedOn": [
+        "area",
+      ],
+      "startDate": "2012-09",
+      "studyType": "Bachelor of Science",
+    },
+  ],
+  "projects": [],
+  "query": "Computer Science",
+  "roles": [],
+}
+`;
+
+exports[`with a auto client > search_experience {"query":"Postgres","since":2021} matches its snapshot 1`] = `
+{
+  "education": [],
+  "projects": [
+    {
+      "description": "Open-source scheduling helper that music schools use to plan student recitals.",
+      "endDate": "2024-08",
+      "highlights": [
+        "Next.js app with Drizzle ORM and PostgreSQL.",
+      ],
+      "matchedOn": [
+        "highlights",
+        "skills",
+      ],
+      "matchedSkills": [
+        "PostgreSQL",
+      ],
+      "name": "Recital Planner",
+      "startDate": "2023-05",
+      "url": "https://github.com/example/recital-planner",
+    },
+  ],
+  "query": "Postgres",
+  "roles": [
+    {
+      "company": "Northwind Health",
+      "endDate": "present",
+      "highlights": [],
+      "matchedOn": [
+        "skills",
+      ],
+      "matchedSkills": [
+        "PostgreSQL",
+      ],
+      "position": "Senior Software Engineer, Mobile and Web",
+      "startDate": "2022-03",
+      "summary": "Patient app and clinician web tools for a telehealth provider.",
+    },
+    {
+      "company": "Fabrikam Studios",
+      "endDate": "2022-02",
+      "highlights": [
+        "Built recurring-booking and availability logic in Node.js and PostgreSQL for 3,000 studios.",
+      ],
+      "matchedOn": [
+        "highlights",
+        "skills",
+      ],
+      "matchedSkills": [
+        "PostgreSQL",
+      ],
+      "position": "Full-Stack Engineer",
+      "startDate": "2019-01",
+      "summary": "Booking and payments platform for creative studios.",
+    },
+  ],
+  "since": 2021,
+}
+`;
+
+exports[`with a auto client > search_experience {"query":"React Native"} matches its snapshot 1`] = `
+{
+  "education": [],
+  "projects": [],
+  "query": "React Native",
+  "roles": [
+    {
+      "company": "Northwind Health",
+      "endDate": "present",
+      "highlights": [
+        "Shipped the patient app to the App Store and Google Play with React Native and Expo; it reached 200,000 monthly active patients.",
+        "Cut cold-start time by 45% by moving to React Native's New Architecture and lazy-loading screens.",
+      ],
+      "matchedOn": [
+        "highlights",
+        "skills",
+      ],
+      "matchedSkills": [
+        "React Native",
+      ],
+      "position": "Senior Software Engineer, Mobile and Web",
+      "startDate": "2022-03",
+      "summary": "Patient app and clinician web tools for a telehealth provider.",
+    },
+  ],
+}
+`;
+
+exports[`with a legacy client > get_contact {} matches its snapshot 1`] = `
+{
+  "availability": "Open to senior full-stack or mobile roles, remote in US time zones or hybrid in Portland. Two weeks' notice.",
+  "email": "jordan@example.com",
+  "name": "Jordan Example",
+  "preferredContact": "Email",
+  "profiles": [
+    {
+      "network": "GitHub",
+      "url": "https://github.com/example",
+    },
+    {
+      "network": "LinkedIn",
+      "url": "https://www.linkedin.com/in/example",
+    },
+  ],
+  "website": "https://example.com",
+}
+`;
+
+exports[`with a legacy client > get_profile {} matches its snapshot 1`] = `
+{
+  "education": [
+    {
+      "area": "Computer Science",
+      "courses": [],
+      "endDate": "2016-05",
+      "institution": "Example State University",
+      "startDate": "2012-09",
+      "studyType": "Bachelor of Science",
+    },
+  ],
+  "headline": "Senior Full-Stack Engineer: React, React Native, Node.js",
+  "links": [
+    {
+      "network": "GitHub",
+      "url": "https://github.com/example",
+      "username": "example",
+    },
+    {
+      "network": "LinkedIn",
+      "url": "https://www.linkedin.com/in/example",
+      "username": "example",
+    },
+  ],
+  "location": "Portland, Oregon, US",
+  "name": "Jordan Example",
+  "summary": "PLACEHOLDER DATA: replace with your own résumé before launch. Full-stack engineer with nine years of TypeScript across web and mobile. Shipped a React Native app to 200,000 monthly patients, built booking and payments systems on PostgreSQL, and set up AI-assisted review workflows for a team of 12.",
+  "website": "https://example.com",
+}
+`;
+
+exports[`with a legacy client > get_project {"name":"recital"} matches its snapshot 1`] = `
+{
+  "projects": [
+    {
+      "description": "Open-source scheduling helper that music schools use to plan student recitals.",
+      "endDate": "2024-08",
+      "highlights": [
+        "Next.js app with Drizzle ORM and PostgreSQL.",
+        "Used by 40 music schools.",
+      ],
+      "keywords": [
+        "open source",
+        "scheduling",
+      ],
+      "name": "Recital Planner",
+      "roles": [
+        "Maintainer",
+      ],
+      "skills": [
+        "Next.js",
+        "PostgreSQL",
+        "TypeScript",
+      ],
+      "startDate": "2023-05",
+      "url": "https://github.com/example/recital-planner",
+    },
+  ],
+}
+`;
+
+exports[`with a legacy client > get_role {"company":"northwind"} matches its snapshot 1`] = `
+{
+  "roles": [
+    {
+      "company": "Northwind Health",
+      "endDate": "present",
+      "highlights": [
+        "Shipped the patient app to the App Store and Google Play with React Native and Expo; it reached 200,000 monthly active patients.",
+        "Cut cold-start time by 45% by moving to React Native's New Architecture and lazy-loading screens.",
+        "Built a shared TypeScript API client used by the mobile app and the Next.js clinician portal.",
+        "Set up Claude Code review agents and CI guardrails for a team of 12; median time to first review fell from two days to six hours.",
+      ],
+      "keywords": [
+        "telehealth",
+        "HIPAA",
+        "mobile",
+      ],
+      "location": "Remote",
+      "position": "Senior Software Engineer, Mobile and Web",
+      "skills": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "AI-assisted development",
+      ],
+      "startDate": "2022-03",
+      "summary": "Patient app and clinician web tools for a telehealth provider.",
+      "url": "https://example.com/northwind",
+    },
+  ],
+}
+`;
+
+exports[`with a legacy client > list_skills {"category":"Mobile"} matches its snapshot 1`] = `
+{
+  "categories": [
+    {
+      "category": "Mobile",
+      "skills": [
+        {
+          "keywords": [
+            "RN",
+            "New Architecture",
+          ],
+          "level": "Advanced",
+          "name": "React Native",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "EAS",
+          ],
+          "level": "Advanced",
+          "name": "Expo",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}
+`;
+
+exports[`with a legacy client > list_skills {} matches its snapshot 1`] = `
+{
+  "categories": [
+    {
+      "category": "Languages",
+      "skills": [
+        {
+          "keywords": [
+            "TS",
+          ],
+          "level": "Expert",
+          "name": "TypeScript",
+          "projects": [
+            "resume-mcp",
+            "Recital Planner",
+          ],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "JS",
+          ],
+          "level": "Expert",
+          "name": "JavaScript",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Contoso Logistics",
+              "endDate": "2018-12",
+              "position": "Software Engineer",
+              "startDate": "2016-06",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      "category": "Web",
+      "skills": [
+        {
+          "keywords": [],
+          "level": "Expert",
+          "name": "React",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+            {
+              "company": "Contoso Logistics",
+              "endDate": "2018-12",
+              "position": "Software Engineer",
+              "startDate": "2016-06",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "App Router",
+            "Server Components",
+          ],
+          "level": "Advanced",
+          "name": "Next.js",
+          "projects": [
+            "Recital Planner",
+          ],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      "category": "Mobile",
+      "skills": [
+        {
+          "keywords": [
+            "RN",
+            "New Architecture",
+          ],
+          "level": "Advanced",
+          "name": "React Native",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "EAS",
+          ],
+          "level": "Advanced",
+          "name": "Expo",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      "category": "Backend",
+      "skills": [
+        {
+          "keywords": [
+            "Express",
+          ],
+          "level": "Expert",
+          "name": "Node.js",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+            {
+              "company": "Contoso Logistics",
+              "endDate": "2018-12",
+              "position": "Software Engineer",
+              "startDate": "2016-06",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "Postgres",
+            "SQL",
+          ],
+          "level": "Advanced",
+          "name": "PostgreSQL",
+          "projects": [
+            "Recital Planner",
+          ],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "payments",
+            "webhooks",
+          ],
+          "level": "Intermediate",
+          "name": "Stripe",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "MCP",
+          ],
+          "level": "Intermediate",
+          "name": "Model Context Protocol",
+          "projects": [
+            "resume-mcp",
+          ],
+          "usedIn": [],
+        },
+        {
+          "keywords": [
+            "Workers",
+          ],
+          "level": "Intermediate",
+          "name": "Cloudflare Workers",
+          "projects": [
+            "resume-mcp",
+          ],
+          "usedIn": [],
+        },
+      ],
+    },
+    {
+      "category": "Testing and delivery",
+      "skills": [
+        {
+          "keywords": [
+            "end-to-end tests",
+            "e2e",
+          ],
+          "level": "Advanced",
+          "name": "Playwright",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Fabrikam Studios",
+              "endDate": "2022-02",
+              "position": "Full-Stack Engineer",
+              "startDate": "2019-01",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "containers",
+          ],
+          "level": "Intermediate",
+          "name": "Docker",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Contoso Logistics",
+              "endDate": "2018-12",
+              "position": "Software Engineer",
+              "startDate": "2016-06",
+            },
+          ],
+        },
+        {
+          "keywords": [
+            "Claude Code",
+            "code review agents",
+          ],
+          "level": "Advanced",
+          "name": "AI-assisted development",
+          "projects": [],
+          "usedIn": [
+            {
+              "company": "Northwind Health",
+              "endDate": "present",
+              "position": "Senior Software Engineer, Mobile and Web",
+              "startDate": "2022-03",
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}
+`;
+
+exports[`with a legacy client > search_experience {"query":"Computer Science"} matches its snapshot 1`] = `
+{
+  "education": [
+    {
+      "area": "Computer Science",
+      "courses": [],
+      "endDate": "2016-05",
+      "institution": "Example State University",
+      "matchedOn": [
+        "area",
+      ],
+      "startDate": "2012-09",
+      "studyType": "Bachelor of Science",
+    },
+  ],
+  "projects": [],
+  "query": "Computer Science",
+  "roles": [],
+}
+`;
+
+exports[`with a legacy client > search_experience {"query":"Postgres","since":2021} matches its snapshot 1`] = `
+{
+  "education": [],
+  "projects": [
+    {
+      "description": "Open-source scheduling helper that music schools use to plan student recitals.",
+      "endDate": "2024-08",
+      "highlights": [
+        "Next.js app with Drizzle ORM and PostgreSQL.",
+      ],
+      "matchedOn": [
+        "highlights",
+        "skills",
+      ],
+      "matchedSkills": [
+        "PostgreSQL",
+      ],
+      "name": "Recital Planner",
+      "startDate": "2023-05",
+      "url": "https://github.com/example/recital-planner",
+    },
+  ],
+  "query": "Postgres",
+  "roles": [
+    {
+      "company": "Northwind Health",
+      "endDate": "present",
+      "highlights": [],
+      "matchedOn": [
+        "skills",
+      ],
+      "matchedSkills": [
+        "PostgreSQL",
+      ],
+      "position": "Senior Software Engineer, Mobile and Web",
+      "startDate": "2022-03",
+      "summary": "Patient app and clinician web tools for a telehealth provider.",
+    },
+    {
+      "company": "Fabrikam Studios",
+      "endDate": "2022-02",
+      "highlights": [
+        "Built recurring-booking and availability logic in Node.js and PostgreSQL for 3,000 studios.",
+      ],
+      "matchedOn": [
+        "highlights",
+        "skills",
+      ],
+      "matchedSkills": [
+        "PostgreSQL",
+      ],
+      "position": "Full-Stack Engineer",
+      "startDate": "2019-01",
+      "summary": "Booking and payments platform for creative studios.",
+    },
+  ],
+  "since": 2021,
+}
+`;
+
+exports[`with a legacy client > search_experience {"query":"React Native"} matches its snapshot 1`] = `
+{
+  "education": [],
+  "projects": [],
+  "query": "React Native",
+  "roles": [
+    {
+      "company": "Northwind Health",
+      "endDate": "present",
+      "highlights": [
+        "Shipped the patient app to the App Store and Google Play with React Native and Expo; it reached 200,000 monthly active patients.",
+        "Cut cold-start time by 45% by moving to React Native's New Architecture and lazy-loading screens.",
+      ],
+      "matchedOn": [
+        "highlights",
+        "skills",
+      ],
+      "matchedSkills": [
+        "React Native",
+      ],
+      "position": "Senior Software Engineer, Mobile and Web",
+      "startDate": "2022-03",
+      "summary": "Patient app and clinician web tools for a telehealth provider.",
+    },
+  ],
+}
+`;

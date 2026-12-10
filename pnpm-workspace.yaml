@@ -1,0 +1,8 @@
+# pnpm install fails until each dependency build script is allowed or refused. Both packages
+# work without theirs: the platform binaries come from optional dependencies.
+allowBuilds:
+  esbuild: false
+  workerd: false
+minimumReleaseAgeExclude:
+  - '@modelcontextprotocol/core@2.5.0'
+  - '@modelcontextprotocol/server@2.5.0'

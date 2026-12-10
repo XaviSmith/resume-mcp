@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.<github-user>/resume",
+  "title": "Résumé",
+  "description": "Ask about a developer's experience, skills and projects, answered from their résumé.",
+  "repository": {
+    "url": "https://github.com/<github-user>/resume-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@your-npm-scope/resume-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://resume-mcp.<workers-subdomain>.workers.dev/mcp"
+    }
+  ]
+}

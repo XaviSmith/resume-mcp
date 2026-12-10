@@ -1,0 +1,55 @@
+{
+  "name": "@your-npm-scope/resume-mcp",
+  "version": "0.1.0",
+  "description": "An MCP server that answers questions about one person's résumé, from a JSON Resume file.",
+  "license": "MIT",
+  "type": "module",
+  "mcpName": "io.github.<github-user>/resume",
+  "bin": {
+    "resume-mcp": "dist/src/stdio.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/<github-user>/resume-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "resume",
+    "json-resume"
+  ],
+  "engines": {
+    "node": ">=20.10"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "build:worker": "wrangler deploy --dry-run --outdir .wrangler/dry-run",
+    "dev": "wrangler dev",
+    "typecheck": "tsc",
+    "test": "pnpm build && vitest run",
+    "test:watch": "vitest",
+    "validate:resume": "node scripts/validate-resume.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm validate:resume && pnpm format:check && pnpm typecheck && pnpm test && pnpm build:worker",
+    "inspect": "pnpm build && npx @modelcontextprotocol/inspector node dist/src/stdio.js",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.0"
+  },
+  "devDependencies": {
+    "@jsonresume/schema": "^1.11.0",
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^26.0.0",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.1"
+  }
+}
