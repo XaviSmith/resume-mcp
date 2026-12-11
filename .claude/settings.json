@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install)",
+      "Bash(pnpm build)",
+      "Bash(pnpm build:worker)",
+      "Bash(pnpm test)",
+      "Bash(pnpm test:*)",
+      "Bash(pnpm typecheck)",
+      "Bash(pnpm check)",
+      "Bash(pnpm validate:resume)",
+      "Bash(pnpm format)",
+      "Bash(pnpm format:check)",
+      "Bash(pnpm exec vitest:*)",
+      "Bash(pnpm dev)",
+      "Bash(node scripts/check-release.mjs:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./.dev.vars*)",
+      "Bash(npm publish:*)",
+      "Bash(pnpm publish:*)",
+      "Bash(wrangler deploy:*)",
+      "Bash(pnpm exec wrangler deploy:*)",
+      "Bash(npx wrangler deploy:*)",
+      "Bash(mcp-publisher publish:*)",
+      "Bash(./mcp-publisher publish:*)",
+      "Bash(pnpm wrangler deploy:*)",
+      "Bash(pnpm dlx wrangler deploy:*)",
+      "Bash(git tag:*)",
+      "Bash(git push * v*)",
+      "Bash(git push *--tags*)",
+      "Bash(git push *--follow-tags*)",
+      "Bash(git push *refs/tags*)",
+      "Bash(gh release create:*)",
+      "Bash(gh workflow run:*)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/format.mjs\""
+          }
+        ]
+      }
+    ]
+  },
+  "extraKnownMarketplaces": {
+    "workflow-tools": {
+      "source": {
+        "source": "github",
+        "repo": "XaviSmith/claude-toolkit"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "toolkit@workflow-tools": true
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "$schema": "https://unpkg.com/@jsonresume/schema@1.11.0/schema.json",
+  "basics": {
+    "name": "Jordan Example",
+    "label": "Senior Full-Stack Engineer: React, React Native, Node.js",
+    "email": "jordan@example.com",
+    "url": "https://example.com",
+    "summary": "PLACEHOLDER DATA: replace with your own résumé before launch. Full-stack engineer with nine years of TypeScript across web and mobile. Shipped a React Native app to 200,000 monthly patients, built booking and payments systems on PostgreSQL, and set up AI-assisted review workflows for a team of 12.",
+    "location": {
+      "city": "Portland",
+      "region": "Oregon",
+      "countryCode": "US"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "example",
+        "url": "https://github.com/example"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "example",
+        "url": "https://www.linkedin.com/in/example"
+      }
+    ],
+    "custom": {
+      "preferredContact": "Email",
+      "availability": "Open to senior full-stack or mobile roles, remote in US time zones or hybrid in Portland. Two weeks' notice."
+    }
+  },
+  "work": [
+    {
+      "name": "Northwind Health",
+      "position": "Senior Software Engineer, Mobile and Web",
+      "location": "Remote",
+      "url": "https://example.com/northwind",
+      "startDate": "2022-03",
+      "summary": "Patient app and clinician web tools for a telehealth provider.",
+      "highlights": [
+        "Shipped the patient app to the App Store and Google Play with React Native and Expo; it reached 200,000 monthly active patients.",
+        "Cut cold-start time by 45% by moving to React Native's New Architecture and lazy-loading screens.",
+        "Built a shared TypeScript API client used by the mobile app and the Next.js clinician portal.",
+        "Set up Claude Code review agents and CI guardrails for a team of 12; median time to first review fell from two days to six hours."
+      ],
+      "keywords": ["telehealth", "HIPAA", "mobile"],
+      "skills": ["react-native", "expo", "typescript", "nextjs", "node", "postgres", "ai-workflow"]
+    },
+    {
+      "name": "Fabrikam Studios",
+      "position": "Full-Stack Engineer",
+      "location": "Portland, OR",
+      "url": "https://example.com/fabrikam",
+      "startDate": "2019-01",
+      "endDate": "2022-02",
+      "summary": "Booking and payments platform for creative studios.",
+      "highlights": [
+        "Built recurring-booking and availability logic in Node.js and PostgreSQL for 3,000 studios.",
+        "Integrated Stripe Checkout and webhooks with idempotent event handling; payment disputes fell 30%.",
+        "Rebuilt the studio dashboard in React and TypeScript, with end-to-end tests in Playwright."
+      ],
+      "keywords": ["SaaS", "payments", "scheduling"],
+      "skills": ["typescript", "react", "node", "postgres", "stripe", "playwright"]
+    },
+    {
+      "name": "Contoso Logistics",
+      "position": "Software Engineer",
+      "location": "Seattle, WA",
+      "startDate": "2016-06",
+      "endDate": "2018-12",
+      "summary": "Shipment tracking for regional carriers.",
+      "highlights": [
+        "Built REST APIs in Node.js and Express for real-time shipment tracking.",
+        "Wrote the first React dashboard, replacing a jQuery app.",
+        "Moved deploys from hand-run scripts to GitHub Actions and Docker."
+      ],
+      "keywords": ["logistics", "APIs"],
+      "skills": ["javascript", "node", "react", "docker"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "resume-mcp",
+      "description": "This server: a résumé that recruiters can query from their own AI client.",
+      "startDate": "2026-12",
+      "url": "https://github.com/example/resume-mcp",
+      "roles": ["Author"],
+      "highlights": [
+        "Serves 2025-era and 2026-07-28 MCP clients from one stateless Cloudflare Worker.",
+        "Every tool is tested through a real MCP client in CI."
+      ],
+      "keywords": ["open source"],
+      "skills": ["typescript", "mcp", "cloudflare-workers"]
+    },
+    {
+      "name": "Recital Planner",
+      "description": "Open-source scheduling helper that music schools use to plan student recitals.",
+      "startDate": "2023-05",
+      "endDate": "2024-08",
+      "url": "https://github.com/example/recital-planner",
+      "roles": ["Maintainer"],
+      "highlights": ["Next.js app with Drizzle ORM and PostgreSQL.", "Used by 40 music schools."],
+      "keywords": ["open source", "scheduling"],
+      "skills": ["nextjs", "postgres", "typescript"]
+    }
+  ],
+  "skills": [
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "level": "Expert",
+      "keywords": ["TS"],
+      "custom": { "category": "Languages" }
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "level": "Expert",
+      "keywords": ["JS"],
+      "custom": { "category": "Languages" }
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "level": "Expert",
+      "keywords": [],
+      "custom": { "category": "Web" }
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "level": "Advanced",
+      "keywords": ["App Router", "Server Components"],
+      "custom": { "category": "Web" }
+    },
+    {
+      "id": "react-native",
+      "name": "React Native",
+      "level": "Advanced",
+      "keywords": ["RN", "New Architecture"],
+      "custom": { "category": "Mobile" }
+    },
+    {
+      "id": "expo",
+      "name": "Expo",
+      "level": "Advanced",
+      "keywords": ["EAS"],
+      "custom": { "category": "Mobile" }
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "level": "Expert",
+      "keywords": ["Express"],
+      "custom": { "category": "Backend" }
+    },
+    {
+      "id": "postgres",
+      "name": "PostgreSQL",
+      "level": "Advanced",
+      "keywords": ["Postgres", "SQL"],
+      "custom": { "category": "Backend" }
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "level": "Intermediate",
+      "keywords": ["payments", "webhooks"],
+      "custom": { "category": "Backend" }
+    },
+    {
+      "id": "mcp",
+      "name": "Model Context Protocol",
+      "level": "Intermediate",
+      "keywords": ["MCP"],
+      "custom": { "category": "Backend" }
+    },
+    {
+      "id": "cloudflare-workers",
+      "name": "Cloudflare Workers",
+      "level": "Intermediate",
+      "keywords": ["Workers"],
+      "custom": { "category": "Backend" }
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "level": "Advanced",
+      "keywords": ["end-to-end tests", "e2e"],
+      "custom": { "category": "Testing and delivery" }
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "level": "Intermediate",
+      "keywords": ["containers"],
+      "custom": { "category": "Testing and delivery" }
+    },
+    {
+      "id": "ai-workflow",
+      "name": "AI-assisted development",
+      "level": "Advanced",
+      "keywords": ["Claude Code", "code review agents"],
+      "custom": { "category": "Testing and delivery" }
+    }
+  ],
+  "education": [
+    {
+      "institution": "Example State University",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Science",
+      "startDate": "2012-09",
+      "endDate": "2016-05"
+    }
+  ]
+}
