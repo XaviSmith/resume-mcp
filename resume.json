@@ -1,214 +1,738 @@
 {
   "$schema": "https://unpkg.com/@jsonresume/schema@1.11.0/schema.json",
   "basics": {
-    "name": "Jordan Example",
+    "name": "Xavier Smith",
     "label": "Senior Full-Stack Engineer: React, React Native, Node.js",
-    "email": "jordan@example.com",
-    "url": "https://example.com",
-    "summary": "PLACEHOLDER DATA: replace with your own résumé before launch. Full-stack engineer with nine years of TypeScript across web and mobile. Shipped a React Native app to 200,000 monthly patients, built booking and payments systems on PostgreSQL, and set up AI-assisted review workflows for a team of 12.",
+    "email": "xavi.d.smith@gmail.com",
+    "url": "https://xavismith.com",
+    "summary": "Senior full-stack and mobile engineer with over ten years of experience building React Native, React and TypeScript apps. Led mobile development for civic apps used by 2,100+ municipalities and for a HIPAA-compliant patient app with 15,000+ users, and set up AI-assisted workflows with Claude Code that cut development cycles by 80%. Also runs Juicy Pulp Games, an indie studio with titles on Steam.",
     "location": {
-      "city": "Portland",
-      "region": "Oregon",
+      "city": "Philadelphia",
+      "region": "Pennsylvania",
       "countryCode": "US"
     },
     "profiles": [
       {
         "network": "GitHub",
-        "username": "example",
-        "url": "https://github.com/example"
+        "username": "XaviSmith",
+        "url": "https://github.com/XaviSmith/"
       },
       {
         "network": "LinkedIn",
-        "username": "example",
-        "url": "https://www.linkedin.com/in/example"
+        "username": "xavismith",
+        "url": "https://www.linkedin.com/in/xavismith"
       }
     ],
     "custom": {
       "preferredContact": "Email",
-      "availability": "Open to senior full-stack or mobile roles, remote in US time zones or hybrid in Portland. Two weeks' notice."
+      "availability": "Open to senior full-stack or mobile roles, remote in US time zones or hybrid near Philadelphia. Two weeks' notice."
     }
   },
   "work": [
     {
-      "name": "Northwind Health",
-      "position": "Senior Software Engineer, Mobile and Web",
+      "name": "Edmund's Govtech",
+      "position": "Senior Software Engineer I, Lead Mobile App Developer",
+      "location": "Egg Harbor, NJ",
+      "url": "https://www.edmundsgovtech.com/",
+      "startDate": "2026-03",
+      "endDate": "2026-10",
+      "summary": "Project lead for civic engagement apps written in React Native, and for the AI-assisted workflows and CI/CD pipelines around them.",
+      "highlights": [
+        "Directed a 3-person engineering team in the ground-up rewrite of legacy EGT civic operations mobile apps utilized by 2,100+ cities and municipalities using ReactJS, TypeScript, HTML/CSS, and Claude Code",
+        "Accelerated development cycles by 80% by pioneering AI-assisted workflows, integrating Claude Code and Model Context Protocol servers (MCPs) for automated code reviews and skill generation",
+        "Engineered comprehensive and automated CI/CD and End-to-End (E2E) testing pipelines using AI integrations with GitLab, Expo EAS, Maestro, and Jest for mobile, alongside Playwright for AngularJS websites",
+        "Architected a scalable monorepo infrastructure from scratch, establishing strict coding standards and integrating Zustand and TanStack Query for robust state management and optimized data fetching",
+        "Partnered with Product Management to define requirements & refine JIRA backlogs, while delivering weekly product demos to executive leadership to align technical milestones with business goals",
+        "Mentored junior backend engineers, translating high-level product requirements and JIRA tickets into tangible and scalable RESTful APIs to power the core Meter Management app",
+        "Managed release management and QA enablement, overseeing build handoffs, establishing testing protocols, and fielding technical queries to streamline QA validation cycles"
+      ],
+      "keywords": [
+        "SaaS",
+        "enterprise",
+        "govtech",
+        "frontend",
+        "mobile",
+        "android",
+        "ios",
+        "leadership"
+      ],
+      "skills": [
+        "react-native",
+        "react",
+        "expo",
+        "typescript",
+        "javascript",
+        "html",
+        "css",
+        "java",
+        "aws",
+        "aws-lambda",
+        "aws-s3",
+        "claude code",
+        "gitlab",
+        "expo eas",
+        "jest",
+        "maestro",
+        "zustand",
+        "tanstack query",
+        "playwright",
+        "xcode",
+        "android studio",
+        "rest api",
+        "ai-workflow",
+        "figma",
+        "CI/CD",
+        "bitbucket",
+        "JIRA",
+        "mcp"
+      ]
+    },
+    {
+      "name": "Game-U",
+      "position": "Full Stack Mobile Developer/Accelerate Instructor",
       "location": "Remote",
-      "url": "https://example.com/northwind",
-      "startDate": "2022-03",
-      "summary": "Patient app and clinician web tools for a telehealth provider.",
+      "startDate": "2024-11",
+      "endDate": "2026-03",
+      "summary": "Laid the foundation for Game-U's all-in-one app and taught students as an Accelerate instructor.",
       "highlights": [
-        "Shipped the patient app to the App Store and Google Play with React Native and Expo; it reached 200,000 monthly active patients.",
-        "Cut cold-start time by 45% by moving to React Native's New Architecture and lazy-loading screens.",
-        "Built a shared TypeScript API client used by the mobile app and the Next.js clinician portal.",
-        "Set up Claude Code review agents and CI guardrails for a team of 12; median time to first review fell from two days to six hours."
+        "Spearheaded full-stack mobile application and system-wide tooling/analytics using React Native, ReactJS, Expo, TypeScript, HTML/CSS, & Redux aimed at increasing client engagement and retention",
+        "Created AI chat companion apps for mobile with voice recognition and facial detection features using Python, Gemini, ElevenLabs, Ollama, Unity, C#, .NET, and Xcode",
+        "Explored and integrated emerging programs and technologies such as ElevenLabs and SadTalker to enhance lesson plans and ensure the use of up-to-date tools and techniques",
+        "Engineered games across a plethora of genres including 3D First Person Shooters and Racers, RPGs, 2D Fighters, and iOS/Android mobile games and apps",
+        "Provided private instruction for adults and children of all ability levels teaching a wide variety of skills including Programming, App and Website Design, Shader Basics, HTML, CSS, and UI/UX design",
+        "Provided hands-on technical guidance to students, empowering them to successfully build, optimize and publish playable games, improving technical and creative skills"
       ],
-      "keywords": ["telehealth", "HIPAA", "mobile"],
-      "skills": ["react-native", "expo", "typescript", "nextjs", "node", "postgres", "ai-workflow"]
+      "keywords": [
+        "mobile",
+        "full stack",
+        "education",
+        "APIs",
+        "scheduling",
+        "logistics",
+        "teaching",
+        "gaming",
+        "art",
+        "animation",
+        "3D",
+        "music",
+        "game dev",
+        "video games",
+        "game development",
+        "web development",
+        "AI"
+      ],
+      "skills": [
+        "typescript",
+        "react-native",
+        "php",
+        "react",
+        "javascript",
+        "html",
+        "css",
+        "python",
+        "unreal engine",
+        "shaders",
+        "3d modelling",
+        "pixel art",
+        "figma",
+        "unity",
+        "construct",
+        "bandlab",
+        "aseprite",
+        "blender",
+        "tinkerCAD",
+        "claude",
+        "chatGPT",
+        "ollama",
+        "gemma",
+        "sadTalker",
+        "facial recognition",
+        "LLM",
+        "web design",
+        "UI/UX",
+        "teaching",
+        "communication",
+        "expo",
+        "redux",
+        "csharp",
+        "dotnet",
+        "xcode",
+        "gemini",
+        "elevenlabs"
+      ]
     },
     {
-      "name": "Fabrikam Studios",
-      "position": "Full-Stack Engineer",
-      "location": "Portland, OR",
-      "url": "https://example.com/fabrikam",
-      "startDate": "2019-01",
-      "endDate": "2022-02",
-      "summary": "Booking and payments platform for creative studios.",
+      "name": "MedTrak, Inc.",
+      "position": "Senior Full Stack Engineer/Lead App Developer (React Native)",
+      "location": "Philadelphia",
+      "startDate": "2017-04",
+      "endDate": "2023-07",
+      "summary": "Senior Full Stack dev and Project Lead for healthcare patient-engagement and digital care navigation app",
       "highlights": [
-        "Built recurring-booking and availability logic in Node.js and PostgreSQL for 3,000 studios.",
-        "Integrated Stripe Checkout and webhooks with idempotent event handling; payment disputes fell 30%.",
-        "Rebuilt the studio dashboard in React and TypeScript, with end-to-end tests in Playwright."
+        "Served as Project Lead for cross-platform CareSense mobile app used by 15k+ users and hospitals to parse, analyze, and display sensitive medical data and significantly improve patient outcomes",
+        "Engineered Full Stack app/website solution and APIs with React Native, ReactJS, HTML/CSS, PHP, SQL",
+        "Unified and handled system-wide AWS S3 integrations ensuring compliance with HIPAA standards",
+        "Fixed native-level iOS/Android crashes and bugs using Xcode and Android Studio, maintained certificates and oversaw app testing and App Store/Google Play presence and publishing for both platforms",
+        "Developed extensive logging & crash reporting tools for the app resulting in 75% faster bugfix times",
+        "Researched and implemented CI/CD workflows using Bitbucket, CodePush, Firebase, APNS, Git, GCP, Fastlane and Jest integrations to streamline product development and deliver customized feature requests for clients under tight timelines in a fast-paced agile environment",
+        "Performed weekly standups and code reviews to provide junior developers with mentorship and coding guidelines and track work & provide project status updates to non-technical teams",
+        "Developed RESTful APIs used by the patient app and website portals to aggregate and parse patient events, authentication, photo and video uploads, push notifications, survey responses, IRC chat and more using PHP and Python",
+        "Created and maintained daily automated database integrity checks using SQL queries to improve system error detection times and rates by 80%"
       ],
-      "keywords": ["SaaS", "payments", "scheduling"],
-      "skills": ["typescript", "react", "node", "postgres", "stripe", "playwright"]
+      "keywords": ["HIPAA", "mobile", "APIs", "Databases", "android", "ios", "leadership"],
+      "skills": [
+        "javascript",
+        "react native",
+        "react",
+        "php",
+        "AWS",
+        "gradle",
+        "Objective-C",
+        "jest",
+        "python",
+        "CI/CD",
+        "html",
+        "css",
+        "sql",
+        "aws-s3",
+        "xcode",
+        "android-studio",
+        "bitbucket",
+        "git",
+        "rest-api"
+      ]
     },
     {
-      "name": "Contoso Logistics",
-      "position": "Software Engineer",
-      "location": "Seattle, WA",
-      "startDate": "2016-06",
-      "endDate": "2018-12",
-      "summary": "Shipment tracking for regional carriers.",
+      "name": "Imagination Vent LLC",
+      "position": "Lead Game Programmer (Unity3D/C#)",
+      "location": "San Diego",
+      "startDate": "2016-08",
+      "endDate": "2017-02",
+      "summary": "Lead programmer for an indie platform fighter called 'Indie Fight'",
       "highlights": [
-        "Built REST APIs in Node.js and Express for real-time shipment tracking.",
-        "Wrote the first React dashboard, replacing a jQuery app.",
-        "Moved deploys from hand-run scripts to GitHub Actions and Docker."
+        "Refactored pre-existing C++/C engine to Unity C# and fixed & built upon existing game architecture for a 3D Platform Fighting Game",
+        "Programmed, oversaw, and contributed heavily to overall game design using Unity and C#",
+        "Trained & managed the programming department and oversaw all version control using Git",
+        "Created weekly demo builds and assisted with product pitches to investors and implemented all feedback to stakeholders' evolving requirements",
+        "Acted as liaison between programming, management & art departments"
       ],
-      "keywords": ["logistics", "APIs"],
-      "skills": ["javascript", "node", "react", "docker"]
+      "keywords": [
+        "Unity",
+        "game design",
+        "game development",
+        "leadership",
+        "refactoring",
+        "debugging",
+        "3D"
+      ],
+      "skills": [
+        "Unity",
+        "C#",
+        "game development",
+        "game design",
+        "3D animation",
+        "debugging",
+        "C++",
+        "state machines",
+        "communication",
+        "CI/CD",
+        "git"
+      ]
     }
   ],
   "projects": [
     {
-      "name": "resume-mcp",
-      "description": "This server: a résumé that recruiters can query from their own AI client.",
-      "startDate": "2026-12",
-      "url": "https://github.com/example/resume-mcp",
-      "roles": ["Author"],
+      "name": "Juicy Pulp Games",
+      "description": "Owner of a small video game studio with multiple released games on Steam/PC",
+      "startDate": "2023-10",
+      "url": "https://store.steampowered.com/search/?developer=Juicy%20Pulp%20Games",
+      "roles": ["Founder/Lead Developer"],
       "highlights": [
-        "Serves 2025-era and 2026-07-28 MCP clients from one stateless Cloudflare Worker.",
-        "Every tool is tested through a real MCP client in CI."
+        "Led a team of 4 to produce, program, and design an action FPS title in Unity3D in C# and .NET and published on Steam",
+        "Integrated back-end systems supporting 1,500+ unique users including authentication, online leaderboards, and deployment configurations for live environments via Steamworks",
+        "Developed cross-team tool suite used by non-programmers for rapid and accessible level generation, trailer production, and event-based scripting",
+        "Programmed customizable and performant AI with versatile enemy behaviors and player detection in a 3D environment using linear algebra and strategy, observer, and visitor patterns",
+        "Designed and implemented all UI/UX components and menus to ensure a seamless user experience",
+        "Optimized game performance for WebGL and lower-end devices, achieving a 60% increase in frame rate and attracting over 20,000 views across 2 demos"
       ],
-      "keywords": ["open source"],
-      "skills": ["typescript", "mcp", "cloudflare-workers"]
+      "keywords": [
+        "game development",
+        "leadership",
+        "3D",
+        "published",
+        "3D animation",
+        "music",
+        "Unity"
+      ],
+      "skills": [
+        "Unity",
+        "C#",
+        ".NET",
+        "WebGL",
+        "3D animation",
+        "shaders",
+        "2.5D",
+        "state machines",
+        "game-ai",
+        "tool generation",
+        "trailer production",
+        "steamworks",
+        "pc"
+      ]
     },
     {
-      "name": "Recital Planner",
-      "description": "Open-source scheduling helper that music schools use to plan student recitals.",
-      "startDate": "2023-05",
-      "endDate": "2024-08",
-      "url": "https://github.com/example/recital-planner",
-      "roles": ["Maintainer"],
-      "highlights": ["Next.js app with Drizzle ORM and PostgreSQL.", "Used by 40 music schools."],
-      "keywords": ["open source", "scheduling"],
-      "skills": ["nextjs", "postgres", "typescript"]
+      "name": "resume-mcp",
+      "description": "This server: an MCP server that lets recruiters ask their own AI assistant about this résumé. It runs as an npm package over stdio and as a Cloudflare Worker over Streamable HTTP.",
+      "startDate": "2026-12",
+      "url": "https://github.com/XaviSmith/resume-mcp",
+      "roles": ["Author"],
+      "highlights": [
+        "Built one MCP server definition on the MCP TypeScript SDK v2 and served it two ways: an npm package over stdio and a stateless Cloudflare Worker over Streamable HTTP",
+        "Designed 6 read-only tools, a fit-assessment prompt and a résumé resource, with search that links each role and project to the skills it used",
+        "Tested every tool through a real MCP client against both MCP protocol versions, with 82 tests and output snapshots running in CI",
+        "Set up tag-driven releases to npm, Cloudflare and the MCP Registry, with each step gated by owner approval",
+        "Built it with Claude Code and a custom review plugin, behind guardrails such as a startup check that refuses to serve a phone number or street address"
+      ],
+      "keywords": ["open source", "AI", "MCP", "serverless"],
+      "skills": [
+        "typescript",
+        "node",
+        "mcp",
+        "cloudflare-workers",
+        "vitest",
+        "github-actions",
+        "claude-code",
+        "ai-workflow"
+      ]
+    },
+    {
+      "name": "Studio Booking",
+      "description": "In development: scheduling and payments for teaching studios. Teachers publish their availability, students book and pay for lessons, and Postgres row-level security keeps each studio's data separate.",
+      "startDate": "2026-12",
+      "url": "https://github.com/XaviSmith/studio-booking",
+      "roles": ["Author"],
+      "highlights": [
+        "Designed the architecture and multi-tenant data model before writing code, and recorded 9 architecture decisions, including tenant isolation with Postgres row-level security"
+      ],
+      "keywords": ["open source", "scheduling", "multi-tenant", "SaaS"],
+      "skills": ["typescript", "nextjs", "react", "postgres", "ai-workflow"]
+    },
+    {
+      "name": "claude-toolkit",
+      "description": "A Claude Code plugin and marketplace that gives every repo the same AI review agents, team skills and guardrail hooks, in local sessions and in CI.",
+      "startDate": "2026-12",
+      "url": "https://github.com/XaviSmith/claude-toolkit",
+      "roles": ["Author"],
+      "highlights": [
+        "Built 2 review agents, one for correctness and one for security, limited to read-only tools, and a skill that runs both over a pull request and posts inline comments",
+        "Wrote 5 team skills covering code review, releases from Conventional Commits, architecture decision records, pull request descriptions and a guardrail log, with 3 behavior evals",
+        "Added a hook that blocks force-pushes and edits to .env files, covered by 12 tests",
+        "Validated the marketplace and plugin in CI, and loaded the plugin into resume-mcp's GitHub Actions so @claude runs there with the same rules, for the repo owner only"
+      ],
+      "keywords": ["open source", "AI", "developer tools", "code review"],
+      "skills": ["claude-code", "ai-workflow", "javascript", "node", "github-actions"]
     }
   ],
   "skills": [
     {
       "id": "typescript",
       "name": "TypeScript",
-      "level": "Expert",
       "keywords": ["TS"],
       "custom": { "category": "Languages" }
     },
     {
       "id": "javascript",
       "name": "JavaScript",
-      "level": "Expert",
       "keywords": ["JS"],
       "custom": { "category": "Languages" }
     },
+    { "id": "html", "name": "HTML", "keywords": ["HTML5"], "custom": { "category": "Languages" } },
+    { "id": "css", "name": "CSS", "keywords": ["CSS3"], "custom": { "category": "Languages" } },
+    { "id": "python", "name": "Python", "keywords": [], "custom": { "category": "Languages" } },
+    { "id": "php", "name": "PHP", "keywords": [], "custom": { "category": "Languages" } },
+    { "id": "java", "name": "Java", "keywords": [], "custom": { "category": "Languages" } },
+    { "id": "sql", "name": "SQL", "keywords": [], "custom": { "category": "Languages" } },
+    { "id": "csharp", "name": "C#", "keywords": [], "custom": { "category": "Languages" } },
     {
-      "id": "react",
-      "name": "React",
-      "level": "Expert",
+      "id": "dotnet",
+      "name": ".NET",
+      "keywords": ["dotnet"],
+      "custom": { "category": "Languages" }
+    },
+    { "id": "cpp", "name": "C++", "keywords": [], "custom": { "category": "Languages" } },
+    {
+      "id": "objective-c",
+      "name": "Objective-C",
       "keywords": [],
-      "custom": { "category": "Web" }
+      "custom": { "category": "Languages" }
     },
-    {
-      "id": "nextjs",
-      "name": "Next.js",
-      "level": "Advanced",
-      "keywords": ["App Router", "Server Components"],
-      "custom": { "category": "Web" }
-    },
+
     {
       "id": "react-native",
       "name": "React Native",
-      "level": "Advanced",
-      "keywords": ["RN", "New Architecture"],
+      "keywords": ["RN"],
       "custom": { "category": "Mobile" }
     },
+    { "id": "expo", "name": "Expo", "keywords": [], "custom": { "category": "Mobile" } },
     {
-      "id": "expo",
-      "name": "Expo",
-      "level": "Advanced",
+      "id": "expo-eas",
+      "name": "Expo EAS",
       "keywords": ["EAS"],
       "custom": { "category": "Mobile" }
     },
+    { "id": "xcode", "name": "Xcode", "keywords": ["iOS"], "custom": { "category": "Mobile" } },
+    {
+      "id": "android-studio",
+      "name": "Android Studio",
+      "keywords": ["Android"],
+      "custom": { "category": "Mobile" }
+    },
+    { "id": "gradle", "name": "Gradle", "keywords": [], "custom": { "category": "Mobile" } },
+
+    { "id": "react", "name": "React", "keywords": ["ReactJS"], "custom": { "category": "Web" } },
+    { "id": "nextjs", "name": "Next.js", "keywords": [], "custom": { "category": "Web" } },
+    {
+      "id": "redux",
+      "name": "Redux",
+      "keywords": ["state management"],
+      "custom": { "category": "Web" }
+    },
+    {
+      "id": "zustand",
+      "name": "Zustand",
+      "keywords": ["state management"],
+      "custom": { "category": "Web" }
+    },
+    {
+      "id": "tanstack-query",
+      "name": "TanStack Query",
+      "keywords": ["React Query"],
+      "custom": { "category": "Web" }
+    },
+
     {
       "id": "node",
       "name": "Node.js",
-      "level": "Expert",
-      "keywords": ["Express"],
-      "custom": { "category": "Backend" }
+      "keywords": ["Node"],
+      "custom": { "category": "Backend and cloud" }
+    },
+    {
+      "id": "rest-api",
+      "name": "REST APIs",
+      "keywords": ["RESTful APIs"],
+      "custom": { "category": "Backend and cloud" }
     },
     {
       "id": "postgres",
       "name": "PostgreSQL",
-      "level": "Advanced",
-      "keywords": ["Postgres", "SQL"],
-      "custom": { "category": "Backend" }
+      "keywords": ["Postgres"],
+      "custom": { "category": "Backend and cloud" }
     },
     {
-      "id": "stripe",
-      "name": "Stripe",
-      "level": "Intermediate",
-      "keywords": ["payments", "webhooks"],
-      "custom": { "category": "Backend" }
+      "id": "aws",
+      "name": "AWS",
+      "keywords": ["Amazon Web Services"],
+      "custom": { "category": "Backend and cloud" }
     },
     {
-      "id": "mcp",
-      "name": "Model Context Protocol",
-      "level": "Intermediate",
-      "keywords": ["MCP"],
-      "custom": { "category": "Backend" }
+      "id": "aws-lambda",
+      "name": "AWS Lambda",
+      "keywords": ["Lambda"],
+      "custom": { "category": "Backend and cloud" }
+    },
+    {
+      "id": "aws-s3",
+      "name": "Amazon S3",
+      "keywords": ["S3"],
+      "custom": { "category": "Backend and cloud" }
     },
     {
       "id": "cloudflare-workers",
       "name": "Cloudflare Workers",
-      "level": "Intermediate",
       "keywords": ["Workers"],
-      "custom": { "category": "Backend" }
+      "custom": { "category": "Backend and cloud" }
+    },
+
+    {
+      "id": "ai-workflow",
+      "name": "AI-assisted development",
+      "keywords": ["Claude Code", "code review agents"],
+      "custom": { "category": "AI" }
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "keywords": ["agents", "skills", "hooks", "plugins"],
+      "custom": { "category": "AI" }
+    },
+    {
+      "id": "mcp",
+      "name": "Model Context Protocol",
+      "keywords": ["MCP", "MCP servers"],
+      "custom": { "category": "AI" }
+    },
+    {
+      "id": "llm",
+      "name": "Large language models",
+      "keywords": ["LLM", "LLMs"],
+      "custom": { "category": "AI" }
+    },
+    { "id": "claude", "name": "Claude", "keywords": ["Anthropic"], "custom": { "category": "AI" } },
+    { "id": "chatgpt", "name": "ChatGPT", "keywords": ["OpenAI"], "custom": { "category": "AI" } },
+    { "id": "gemini", "name": "Gemini", "keywords": [], "custom": { "category": "AI" } },
+    { "id": "gemma", "name": "Gemma", "keywords": [], "custom": { "category": "AI" } },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "keywords": ["local LLMs"],
+      "custom": { "category": "AI" }
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "keywords": ["voice AI", "text to speech"],
+      "custom": { "category": "AI" }
+    },
+    {
+      "id": "sadtalker",
+      "name": "SadTalker",
+      "keywords": ["talking-head animation"],
+      "custom": { "category": "AI" }
+    },
+    {
+      "id": "facial-recognition",
+      "name": "Facial recognition",
+      "keywords": ["facial detection"],
+      "custom": { "category": "AI" }
+    },
+
+    {
+      "id": "jest",
+      "name": "Jest",
+      "keywords": ["unit tests"],
+      "custom": { "category": "Testing and delivery" }
+    },
+    {
+      "id": "vitest",
+      "name": "Vitest",
+      "keywords": ["unit tests"],
+      "custom": { "category": "Testing and delivery" }
     },
     {
       "id": "playwright",
       "name": "Playwright",
-      "level": "Advanced",
       "keywords": ["end-to-end tests", "e2e"],
       "custom": { "category": "Testing and delivery" }
     },
     {
-      "id": "docker",
-      "name": "Docker",
-      "level": "Intermediate",
-      "keywords": ["containers"],
+      "id": "maestro",
+      "name": "Maestro",
+      "keywords": ["mobile end-to-end tests"],
       "custom": { "category": "Testing and delivery" }
     },
     {
-      "id": "ai-workflow",
-      "name": "AI-assisted development",
-      "level": "Advanced",
-      "keywords": ["Claude Code", "code review agents"],
+      "id": "ci-cd",
+      "name": "CI/CD",
+      "keywords": ["continuous integration", "continuous delivery"],
       "custom": { "category": "Testing and delivery" }
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions",
+      "keywords": [],
+      "custom": { "category": "Testing and delivery" }
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "keywords": ["GitLab CI"],
+      "custom": { "category": "Testing and delivery" }
+    },
+    {
+      "id": "bitbucket",
+      "name": "Bitbucket",
+      "keywords": [],
+      "custom": { "category": "Testing and delivery" }
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "keywords": ["version control"],
+      "custom": { "category": "Testing and delivery" }
+    },
+    {
+      "id": "debugging",
+      "name": "Debugging",
+      "keywords": [],
+      "custom": { "category": "Testing and delivery" }
+    },
+
+    {
+      "id": "unity",
+      "name": "Unity",
+      "keywords": ["Unity3D"],
+      "custom": { "category": "Game development" }
+    },
+    {
+      "id": "unreal-engine",
+      "name": "Unreal Engine",
+      "keywords": [],
+      "custom": { "category": "Game development" }
+    },
+    {
+      "id": "construct",
+      "name": "Construct",
+      "keywords": [],
+      "custom": { "category": "Game development" }
+    },
+    {
+      "id": "game-development",
+      "name": "Game development",
+      "keywords": [],
+      "custom": { "category": "Game development" }
+    },
+    {
+      "id": "game-design",
+      "name": "Game design",
+      "keywords": [],
+      "custom": { "category": "Game development" }
+    },
+    {
+      "id": "game-ai",
+      "name": "Game AI",
+      "keywords": ["enemy AI"],
+      "custom": { "category": "Game development" }
+    },
+    {
+      "id": "state-machines",
+      "name": "State machines",
+      "keywords": [],
+      "custom": { "category": "Game development" }
+    },
+    {
+      "id": "shaders",
+      "name": "Shaders",
+      "keywords": [],
+      "custom": { "category": "Game development" }
+    },
+    {
+      "id": "webgl",
+      "name": "WebGL",
+      "keywords": [],
+      "custom": { "category": "Game development" }
+    },
+    { "id": "2-5d", "name": "2.5D", "keywords": [], "custom": { "category": "Game development" } },
+    {
+      "id": "steamworks",
+      "name": "Steamworks",
+      "keywords": ["Steam"],
+      "custom": { "category": "Game development" }
+    },
+    {
+      "id": "pc",
+      "name": "PC games",
+      "keywords": [],
+      "custom": { "category": "Game development" }
+    },
+    {
+      "id": "tool-generation",
+      "name": "Tools programming",
+      "keywords": ["internal tools", "level editors"],
+      "custom": { "category": "Game development" }
+    },
+
+    {
+      "id": "ui-ux",
+      "name": "UI/UX design",
+      "keywords": ["UI design", "UX design"],
+      "custom": { "category": "Design and media" }
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "keywords": [],
+      "custom": { "category": "Design and media" }
+    },
+    {
+      "id": "web-design",
+      "name": "Web design",
+      "keywords": [],
+      "custom": { "category": "Design and media" }
+    },
+    {
+      "id": "3d-modelling",
+      "name": "3D modeling",
+      "keywords": ["3D modelling"],
+      "custom": { "category": "Design and media" }
+    },
+    {
+      "id": "3d-animation",
+      "name": "3D animation",
+      "keywords": [],
+      "custom": { "category": "Design and media" }
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "keywords": [],
+      "custom": { "category": "Design and media" }
+    },
+    {
+      "id": "pixel-art",
+      "name": "Pixel art",
+      "keywords": [],
+      "custom": { "category": "Design and media" }
+    },
+    {
+      "id": "aseprite",
+      "name": "Aseprite",
+      "keywords": [],
+      "custom": { "category": "Design and media" }
+    },
+    {
+      "id": "tinkercad",
+      "name": "Tinkercad",
+      "keywords": [],
+      "custom": { "category": "Design and media" }
+    },
+    {
+      "id": "bandlab",
+      "name": "BandLab",
+      "keywords": ["music production"],
+      "custom": { "category": "Design and media" }
+    },
+    {
+      "id": "trailer-production",
+      "name": "Trailer production",
+      "keywords": ["video editing"],
+      "custom": { "category": "Design and media" }
+    },
+
+    {
+      "id": "teaching",
+      "name": "Teaching",
+      "keywords": ["mentoring", "instruction"],
+      "custom": { "category": "Ways of working" }
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "keywords": [],
+      "custom": { "category": "Ways of working" }
+    },
+    {
+      "id": "jira",
+      "name": "Jira",
+      "keywords": ["backlog refinement"],
+      "custom": { "category": "Ways of working" }
     }
   ],
   "education": [
     {
-      "institution": "Example State University",
+      "institution": "Drexel University",
       "area": "Computer Science",
       "studyType": "Bachelor of Science",
-      "startDate": "2012-09",
+      "startDate": "2011-09",
       "endDate": "2016-05"
     }
   ]

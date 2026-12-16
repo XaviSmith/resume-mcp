@@ -11,3 +11,5 @@ mcp-publisher
 .mcpregistry_*
 .claude/settings.local.json
 CLAUDE.local.md
+
+resume-example.json
