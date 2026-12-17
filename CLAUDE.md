@@ -18,7 +18,9 @@ Worker over Streamable HTTP.
   points call it through `createServer()`; never register anything in `stdio.ts` or `worker.ts`.
 - `src/resume.ts` holds the lookups as pure functions; keep MCP types out of it.
 - `src/data.ts` parses `resume.json` with Zod at startup and refuses to start if
-  `src/private.ts` finds a phone number, or a street address or postal code field.
+  `src/private.ts` finds a phone number, or a street address or postal code field, or if
+  `src/skill-refs.ts` finds a role or project naming a skill that isn't in the skills list.
+  `pnpm validate:resume` runs both checks without a build; keep those two files import-free.
 - Tests run against `test/fixtures/resume.json`, so editing `resume.json` never breaks them.
 - `src/worker.ts` adds routing (`/`, `/mcp`) and CORS around the SDK's `createMcpHandler`.
   See `docs/adr/0002-sdk-web-standard-handler.md`.
