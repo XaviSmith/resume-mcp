@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { loadResume, ResumeSchema } from '../src/data.js';
 import { findPrivateFields } from '../src/private.js';
-import { createMatcher, getProfile, normalize, searchExperience } from '../src/resume.js';
+import { createMatcher, getProfile, searchExperience } from '../src/resume.js';
+import { findUnknownSkillRefs, normalize } from '../src/skill-refs.js';
 import { fixtureResume } from './helpers.js';
 
 const fixture = ResumeSchema.parse({
@@ -33,6 +34,24 @@ describe('normalize', () => {
     expect(normalize('Node.js')).toBe('nodejs');
     expect(normalize('Résumé')).toBe('resume');
     expect(normalize('C++')).toBe('c++');
+  });
+});
+
+describe('findUnknownSkillRefs', () => {
+  it('reports each reference that is not a skill id or name, with where it is', () => {
+    const found = findUnknownSkillRefs({
+      skills: [{ id: 'postgres', name: 'PostgreSQL' }],
+      work: [{ skills: ['Postgres', 'postgress'] }],
+      projects: [{ skills: ['PostgreSQL'] }, { skills: ['redis'] }],
+    });
+    expect(found.map(({ path, ref }) => ({ path, ref }))).toEqual([
+      { path: ['work', 0, 'skills', 1], ref: 'postgress' },
+      { path: ['projects', 1, 'skills', 0], ref: 'redis' },
+    ]);
+  });
+
+  it('skips raw JSON that is the wrong shape instead of throwing', () => {
+    expect(findUnknownSkillRefs({ skills: 'none', work: [null, { skills: [42] }] })).toEqual([]);
   });
 });
 

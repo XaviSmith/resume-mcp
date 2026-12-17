@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import resumeJson from '../resume.json' with { type: 'json' };
 import { findPrivateFields } from './private.js';
-import { normalize } from './resume.js';
+import { findUnknownSkillRefs } from './skill-refs.js';
 
 // The subset of the JSON Resume schema (https://jsonresume.org/schema) the tools read.
 // Unknown keys are dropped here; resume://json still serves the whole file.
@@ -97,20 +97,9 @@ export const ResumeSchema = z
   })
   .superRefine((resume, ctx) => {
     // A mistyped reference would silently drop the role from list_skills and some searches.
-    const known = new Set(
-      resume.skills.flatMap((skill) => [skill.id ?? skill.name, skill.name].map(normalize)),
-    );
-    for (const section of ['work', 'projects'] as const) {
-      resume[section].forEach((entry, index) => {
-        entry.skills.forEach((ref, position) => {
-          if (known.has(normalize(ref))) return;
-          ctx.addIssue({
-            code: 'custom',
-            path: [section, index, 'skills', position],
-            message: `"${ref}" is not the id or name of anything in the skills list`,
-          });
-        });
-      });
+    // `pnpm validate:resume` runs the same check without starting the server.
+    for (const { path, message } of findUnknownSkillRefs(resume)) {
+      ctx.addIssue({ code: 'custom', path, message });
     }
   });
 

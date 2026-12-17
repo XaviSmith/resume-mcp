@@ -12,8 +12,8 @@ served publicly, word for word, through `resume://json`.
    - Dates are `YYYY-MM`. Leave `endDate` out for a current role.
    - Each skill in `skills` has a stable `id` and a `custom.category`. Roles and projects list
      the skills they used by `id` in their own `skills` array; that is what lets
-     `search_experience` and `list_skills` connect them. The server refuses to start if one
-     isn't in `skills`.
+     `search_experience` and `list_skills` connect them. `pnpm validate:resume` reports one
+     that isn't in `skills`, and the server refuses to start.
    - Bullet points start with a past-tense verb and carry a number when there is one.
    - Never add a phone number, street address or postal code anywhere. The server refuses to
      start if it finds a phone number or one of those fields, but it can't spot a street

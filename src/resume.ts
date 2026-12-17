@@ -1,4 +1,5 @@
 import type { EducationEntry, ProjectEntry, Resume, SkillEntry, WorkEntry } from './data.js';
+import { normalize } from './skill-refs.js';
 
 // Pure lookups over a parsed résumé. No MCP types here, so these are easy to unit test.
 
@@ -20,15 +21,6 @@ export type MatchField =
 
 const PRESENT = 'present';
 const LETTER_OR_DIGIT = '[\\p{L}\\p{N}]';
-
-/** Lowercase, strip accents and keep only letters, digits, + and #, so "Node.js" equals "nodejs". */
-export function normalize(term: string): string {
-  return term
-    .normalize('NFKD')
-    .replace(/[̀-ͯ]/g, '')
-    .toLowerCase()
-    .replace(/[^\p{L}\p{N}+#]/gu, '');
-}
 
 function escapeRegExp(text: string): string {
   return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
