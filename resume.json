@@ -30,7 +30,7 @@
   },
   "work": [
     {
-      "name": "Edmund's Govtech",
+      "name": "Edmund's GovTech",
       "position": "Senior Software Engineer I, Lead Mobile App Developer",
       "location": "Egg Harbor, NJ",
       "url": "https://www.edmundsgovtech.com/",
@@ -38,7 +38,7 @@
       "endDate": "2026-10",
       "summary": "Project lead for civic engagement apps written in React Native, and for the AI-assisted workflows and CI/CD pipelines around them.",
       "highlights": [
-        "Directed a 3-person engineering team in the ground-up rewrite of legacy EGT civic operations mobile apps utilized by 2,100+ cities and municipalities using ReactJS, TypeScript, HTML/CSS, and Claude Code",
+        "Directed a 3-person engineering team in the ground-up rewrite of legacy EGT civic operations mobile apps utilized by 2,100+ cities and municipalities using React Native, TypeScript, HTML/CSS, and Claude Code",
         "Accelerated development cycles by 80% by pioneering AI-assisted workflows, integrating Claude Code and Model Context Protocol servers (MCPs) for automated code reviews and skill generation",
         "Engineered comprehensive and automated CI/CD and End-to-End (E2E) testing pipelines using AI integrations with GitLab, Expo EAS, Maestro, and Jest for mobile, alongside Playwright for AngularJS websites",
         "Architected a scalable monorepo infrastructure from scratch, establishing strict coding standards and integrating Zustand and TanStack Query for robust state management and optimized data fetching",
@@ -93,7 +93,7 @@
       "location": "Remote",
       "startDate": "2024-11",
       "endDate": "2026-03",
-      "summary": "Laid the foundation for Game-U's all-in-one app and taught students as an Accelerate instructor.",
+      "summary": "Laid the foundation for a Game-U all-in-one app and taught students as an Accelerate instructor.",
       "highlights": [
         "Spearheaded full-stack mobile application and system-wide tooling/analytics using React Native, ReactJS, Expo, TypeScript, HTML/CSS, & Redux aimed at increasing client engagement and retention",
         "Created AI chat companion apps for mobile with voice recognition and facial detection features using Python, Gemini, ElevenLabs, Ollama, Unity, C#, .NET, and Xcode",
