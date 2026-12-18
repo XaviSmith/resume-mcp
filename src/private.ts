@@ -1,5 +1,6 @@
 // The server hands the whole of resume.json to anyone who asks, so contact details that should
-// stay private must never be in it. scripts/validate-resume.mjs runs this file directly with
+// stay private must never be in it. This validates that nothing private gets committed.
+// scripts/validate-resume.mjs runs this file directly with
 // Node's type stripping, so keep it free of imports and of TypeScript-only runtime syntax.
 
 const PRIVATE_KEYS = new Set([

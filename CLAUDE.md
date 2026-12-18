@@ -34,9 +34,7 @@ Worker over Streamable HTTP.
 - Tools are read-only: no network, storage, secrets or model calls. Changing that needs an ADR.
 - Tests talk to the server through a real SDK client, for both protocol eras. Don't test by
   calling tool handlers directly.
-- A version bump touches four places; `node scripts/check-release.mjs --allow-placeholders`
-  checks them.
-- Placeholders (`<github-user>`, `your-npm-scope`, `<workers-subdomain>`) stay until the owner
-  replaces them; never guess real values.
+- A version bump touches four places; `node scripts/check-release.mjs` checks them, and that
+  no `<placeholder>` is left in the files that ship.
 - Never publish or deploy from a session. Releases go through a `v*` tag and `publish.yml`.
 - When you add a hook or rule, log why in `docs/ai-workflow.md`.
