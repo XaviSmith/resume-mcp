@@ -1,7 +1,7 @@
 # How this repo uses Claude
 
 Claude Code writes and reviews most of the code here, under the rules in `CLAUDE.md`, the
-shared [claude-toolkit](https://github.com/<github-user>/claude-toolkit) plugin, and the
+shared [claude-toolkit](https://github.com/XaviSmith/claude-toolkit) plugin, and the
 guardrails below. Every merge still needs the owner's approval and a green CI run.
 
 - **Locally:** Claude Code with claude-toolkit installed at project scope, plus two repo
@@ -29,3 +29,4 @@ Each guardrail gets a line: what went wrong, or what it prevents, and the fix.
 | 2026-12-08 | `src/data.ts` refuses a skill reference that isn't in the skills list                                          | A review found that a typo would silently drop a role from `list_skills`.                                                                        |
 | 2026-12-08 | The Prettier hook skips files outside this repo                                                                | A review found that it would reformat files edited in neighbouring repos.                                                                        |
 | 2026-12-16 | `validate:resume` runs the server's skill-reference check from `src/skill-refs.ts`, and a test runs the script | It called the filled-in résumé valid while 60 skill references weren't in the skills list, so the server would have refused to start.            |
+| 2026-12-17 | The strict `check-release.mjs` also checks `LICENSE` for placeholders                                          | `LICENSE` ships in the npm package, but the check skipped it, so a release could have named `<copyright-holder>` as the copyright owner.         |

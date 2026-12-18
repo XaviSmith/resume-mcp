@@ -1,10 +1,10 @@
 {
-  "name": "@your-npm-scope/resume-mcp",
+  "name": "@xavismith/resume-mcp",
   "version": "0.1.0",
   "description": "An MCP server that answers questions about one person's résumé, from a JSON Resume file.",
   "license": "MIT",
   "type": "module",
-  "mcpName": "io.github.<github-user>/resume",
+  "mcpName": "io.github.XaviSmith/resume",
   "bin": {
     "resume-mcp": "dist/src/stdio.js"
   },
@@ -13,7 +13,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/<github-user>/resume-mcp.git"
+    "url": "git+https://github.com/XaviSmith/resume-mcp.git"
   },
   "keywords": [
     "mcp",

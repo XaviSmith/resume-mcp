@@ -23,6 +23,6 @@ served publicly, word for word, through `resume://json`.
    a real bug. Don't update snapshots for a content change.
 4. Bump the version, patch for wording and minor for new roles, projects or skills, in all
    four places: `package.json`, `src/version.ts`, and `version` plus `packages[0].version` in
-   `server.json`. Then run `node scripts/check-release.mjs --allow-placeholders`.
+   `server.json`. Then run `node scripts/check-release.mjs`.
 5. Summarize the change for the PR description and suggest the release tag, e.g. `v0.2.0`.
    Don't tag or publish; the user does that and `publish.yml` takes it from there.

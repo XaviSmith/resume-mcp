@@ -1,6 +1,6 @@
 // Checks that package.json, server.json and src/version.ts agree before a release.
 // Usage: node scripts/check-release.mjs [vX.Y.Z] [--allow-placeholders]
-// publish.yml passes the tag; tests pass --allow-placeholders so CI works before the first publish.
+// publish.yml passes the tag. The test passes --allow-placeholders, so editing resume.json can't fail it.
 import { readFile } from 'node:fs/promises';
 
 const args = process.argv.slice(2);
@@ -42,12 +42,13 @@ for (const entry of npmPackages) {
 }
 
 if (!allowPlaceholders) {
-  // README.md and resume.json ship in the npm package too.
+  // README.md, LICENSE and resume.json ship in the npm package too.
   const placeholder = /<[a-z-]+>|your-npm-scope|placeholder data|\bexample\.com\b/gi;
   for (const [file, text] of [
     ['package.json', pkgText],
     ['server.json', serverText],
     ['README.md', await read('README.md')],
+    ['LICENSE', await read('LICENSE')],
     ['resume.json', await read('resume.json')],
   ]) {
     const found = [...new Set(text.match(placeholder))];

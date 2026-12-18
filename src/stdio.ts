@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// npm entry point: `npx @your-npm-scope/resume-mcp` runs the server over stdio.
+// npm entry point: `npx @xavismith/resume-mcp` runs the server over stdio.
 import { serveStdio } from '@modelcontextprotocol/server/stdio';
 import { createServer } from './server.js';
 import { VERSION } from './version.js';

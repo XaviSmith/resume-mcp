@@ -7,7 +7,7 @@ const run = promisify(execFile);
 const script = fileURLToPath(new URL('../scripts/check-release.mjs', import.meta.url));
 
 describe('release metadata', () => {
-  // Placeholders are allowed until the first publish; publish.yml runs the strict check.
+  // Skips the placeholder check, so editing resume.json can't fail a test; publish.yml runs it.
   it('package.json, server.json and src/version.ts agree', async () => {
     const { stdout } = await run(process.execPath, [script, '--allow-placeholders']);
     expect(stdout).toContain('Release metadata is consistent');

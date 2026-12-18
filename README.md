@@ -4,14 +4,12 @@ Ask your AI assistant about my experience. This is an [MCP](https://modelcontext
 server that answers questions about my résumé (_"Has this person shipped React Native to
 production?"_) by looking things up in a single [JSON Resume](https://jsonresume.org) file.
 
-> The résumé in this repo is placeholder data until launch.
-
 ## Connect
 
 **Hosted (no install).** Claude Code:
 
 ```sh
-claude mcp add --transport http resume https://resume-mcp.<workers-subdomain>.workers.dev/mcp
+claude mcp add --transport http resume https://resume-mcp.xavismith.workers.dev/mcp
 ```
 
 Any client that supports Streamable HTTP can use the same URL.
@@ -21,7 +19,7 @@ Any client that supports Streamable HTTP can use the same URL.
 ```json
 {
   "mcpServers": {
-    "resume": { "command": "npx", "args": ["-y", "@your-npm-scope/resume-mcp"] }
+    "resume": { "command": "npx", "args": ["-y", "@xavismith/resume-mcp"] }
   }
 }
 ```
@@ -68,7 +66,7 @@ flowchart LR
 
 Claude Code writes and reviews the code under the rules in [CLAUDE.md](CLAUDE.md), using a
 shared plugin of review agents and skills
-([claude-toolkit](https://github.com/<github-user>/claude-toolkit)) plus two repo skills:
+([claude-toolkit](https://github.com/XaviSmith/claude-toolkit)) plus two repo skills:
 `update-resume` and `add-tool`. Mentioning `@claude` on an issue or PR runs the same setup in
 GitHub Actions. Every merge needs my approval and green CI. The guardrails, and why each
 exists, are in [docs/ai-workflow.md](docs/ai-workflow.md).
