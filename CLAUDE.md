@@ -37,4 +37,11 @@ Worker over Streamable HTTP.
 - A version bump touches four places; `node scripts/check-release.mjs` checks them, and that
   no `<placeholder>` is left in the files that ship.
 - Never publish or deploy from a session. Releases go through a `v*` tag and `publish.yml`.
+  The deny rules in `.claude/settings.json` block the usual ways to create or push a release tag
+  (`v` and a digit), so don't name branches that way, and `gh api` asks first. They catch
+  mistakes, not deliberate workarounds: `publish.yml`'s checks and the owner's approval are what
+  stop a release.
+- claude-toolkit is pinned to its `toolkit--v0.1.0` tag in `.claude/settings.json`. `claude.yml`
+  reads the tag from there and checks it is still the commit in `TOOLKIT_COMMIT`. Move the pin
+  only in a PR, changing both.
 - When you add a hook or rule, log why in `docs/ai-workflow.md`.

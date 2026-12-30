@@ -30,13 +30,27 @@
       "Bash(pnpm wrangler deploy:*)",
       "Bash(pnpm dlx wrangler deploy:*)",
       "Bash(git tag:*)",
-      "Bash(git push * v*)",
+      "Bash(git update-ref *refs/tags*)",
+      "Bash(git push * v0*)",
+      "Bash(git push * v1*)",
+      "Bash(git push * v2*)",
+      "Bash(git push * v3*)",
+      "Bash(git push * v4*)",
+      "Bash(git push * v5*)",
+      "Bash(git push * v6*)",
+      "Bash(git push * v7*)",
+      "Bash(git push * v8*)",
+      "Bash(git push * v9*)",
       "Bash(git push *--tags*)",
       "Bash(git push *--follow-tags*)",
+      "Bash(git push *--mirror*)",
       "Bash(git push *refs/tags*)",
       "Bash(gh release create:*)",
+      "Bash(gh release new:*)",
+      "Bash(gh alias set:*)",
       "Bash(gh workflow run:*)"
-    ]
+    ],
+    "ask": ["Bash(gh api:*)"]
   },
   "hooks": {
     "PostToolUse": [
@@ -55,7 +69,8 @@
     "workflow-tools": {
       "source": {
         "source": "github",
-        "repo": "XaviSmith/claude-toolkit"
+        "repo": "XaviSmith/claude-toolkit",
+        "ref": "toolkit--v0.1.0"
       }
     }
   },
