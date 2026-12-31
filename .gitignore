@@ -10,6 +10,7 @@ coverage/
 mcp-publisher
 .mcpregistry_*
 .claude/settings.local.json
+.claude/worktrees/
 CLAUDE.local.md
 
 resume-example.json

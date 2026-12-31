@@ -53,10 +53,27 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
 
+      # claude-toolkit at the tag .claude/settings.json pins, so CI loads the same plugin as local
+      # sessions. The action accepts a local path, or a Git URL only if it ends in .git, which
+      # leaves no room for a tag. A tag can be moved, so the clone must also be the commit below;
+      # change it whenever the pin moves.
+      - name: Fetch claude-toolkit at its pinned tag
+        env:
+          TOOLKIT_COMMIT: 31cf4f5f96e4e0dcb44ad05a399280d69542f993 # toolkit--v0.1.0
+        run: |
+          ref=$(jq -er '.extraKnownMarketplaces["workflow-tools"].source.ref' .claude/settings.json)
+          git -c advice.detachedHead=false clone --quiet --depth 1 --branch "$ref" \
+            "https://github.com/$GITHUB_REPOSITORY_OWNER/claude-toolkit.git" "$RUNNER_TEMP/claude-toolkit"
+          actual=$(git -C "$RUNNER_TEMP/claude-toolkit" rev-parse HEAD)
+          if [ "$actual" != "$TOOLKIT_COMMIT" ]; then
+            echo "::error::claude-toolkit $ref is commit $actual, not $TOOLKIT_COMMIT. If the pin moved on purpose, update TOOLKIT_COMMIT."
+            exit 1
+          fi
+
       - uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1.0.296
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          plugin_marketplaces: https://github.com/${{ github.repository_owner }}/claude-toolkit.git
+          plugin_marketplaces: ${{ runner.temp }}/claude-toolkit
           plugins: toolkit@workflow-tools
           # Leave other people's comments out of what Claude reads.
           include_comments_by_actor: ${{ github.repository_owner }},claude[bot]
